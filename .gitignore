@@ -10,4 +10,7 @@ printer-[0-9]*_[0-9]*.cfg
 ._*
 printer_data/config/telegram.conf
 .theme/
-adxl_results/
+/printer_data/config/adxl_results/*
+!/printer_data/config/adxl_results/chopper_magnitude/
+/printer_data/config/adxl_results/chopper_magnitude/*
+!/printer_data/config/adxl_results/chopper_magnitude/*.html
